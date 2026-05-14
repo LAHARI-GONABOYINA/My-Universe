@@ -1,0 +1,10 @@
+html{
+    font-size: large;
+}
+body {
+    background: linear-gradient( rgb(1, 1, 89), rgb(105, 134, 188));
+    color: white;
+    background-repeat: no-repeat;
+    background-attachment:fixed ;
+}
+ 
